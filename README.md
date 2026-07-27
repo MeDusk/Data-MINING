@@ -5,7 +5,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project applies **unsupervised machine learning** to discover acoustic structure within a large-scale Spotify dataset. Rather than relying on commercial genre labels, we cluster songs based on their **objective audio properties** (energy, danceability, acousticness, etc.) and evaluate how these acoustic clusters correspond to human-defined genres.
 
@@ -29,7 +29,7 @@ Data-MINING/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 | Property | Value |
 |---|---|
@@ -55,7 +55,7 @@ Data-MINING/
 
 ---
 
-## 🔬 Methodology — 4 Phases
+## Methodology — 4 Phases
 
 ### Phase 1 · Data Preparation & Exploration
 - Loading and initial inspection of 32,833 tracks × 23 columns
@@ -93,18 +93,18 @@ Data-MINING/
 | GMM | 6 | -0.0205 | 0.0744 | 4.0008 |
 | Hierarchical Ward | 6 | 0.0805 | 0.0832 | 1.9954 |
 
-> ✅ **K-means (k=6)** selected as best method by NMI criterion (genre correspondence)
+ **K-means (k=6)** selected as best method by NMI criterion (genre correspondence)
 
 ### Semantic Labels — 6 Acoustic Clusters
 
 | Cluster | Label | Dominant Feature | Main Genres |
 |---|---|---|---|
-| 0 | 🎉 Energetic-Dance (Latin/Pop) | valence +0.73σ | Latin, Pop |
-| 1 | 🎤 Live Performances | liveness +2.74σ | EDM, Rock, Rap |
-| 2 | 🎙️ Rap & Vocal Music | speechiness +2.03σ | Rap (53%), R&B |
-| 3 | 🎸 Calm Acoustic Ballads | acousticness +1.57σ | R&B, Rock, Pop |
-| 4 | 🎹 Instrumental Electronic | instrumentalness +2.95σ | EDM (58%) |
-| 5 | ⚡ High-Energy Dance | energy max | EDM, Rock |
+| 0 | Energetic-Dance (Latin/Pop) | valence +0.73σ | Latin, Pop |
+| 1 | Live Performances | liveness +2.74σ | EDM, Rock, Rap |
+| 2 | Rap & Vocal Music | speechiness +2.03σ | Rap (53%), R&B |
+| 3 | Calm Acoustic Ballads | acousticness +1.57σ | R&B, Rock, Pop |
+| 4 | Instrumental Electronic | instrumentalness +2.95σ | EDM (58%) |
+| 5 | High-Energy Dance | energy max | EDM, Rock |
 
 ---
 
@@ -121,7 +121,7 @@ pandas · numpy · matplotlib · seaborn · scikit-learn · scipy · umap-learn
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # 1. Clone the repository
@@ -135,11 +135,11 @@ pip install pandas numpy matplotlib seaborn scikit-learn scipy umap-learn
 jupyter notebook notebooks/Data_mining.ipynb
 ```
 
-> ⚠️ Place the Spotify dataset at `Data/spotify_songs.csv` before running the notebook.
+ Place the Spotify dataset at `Data/spotify_songs.csv` before running the notebook.
 
 ---
 
-## 💡 Key Insights
+## Key Insights
 
 1. **Genres ≠ Acoustic clusters** — Commercial genres integrate cultural/marketing criteria beyond audio properties. Low NMI (0.098) is expected per MIR literature (0.08–0.15 range).
 2. **Binary structure dominates** — The fundamental acoustic opposition is energetic/calm (PC1, 21.52% variance), transcending genre boundaries.
@@ -149,7 +149,7 @@ jupyter notebook notebooks/Data_mining.ipynb
 
 ---
 
-## 📝 Academic Report
+## Academic Report
 
 The full report (`rapport/rapport_data_mining.pdf`) covers:
 - Statistical validation (ANOVA tests)
@@ -160,7 +160,7 @@ The full report (`rapport/rapport_data_mining.pdf`) covers:
 
 ---
 
-## 🔭 Future Work
+## Future Work
 
 - **Deep Learning**: VAE autoencoders for non-linear latent representations
 - **Temporal features**: Intro/verse/chorus structure via audio segmentation
@@ -170,7 +170,7 @@ The full report (`rapport/rapport_data_mining.pdf`) covers:
 
 ---
 
-## 👤 Author
+## Author
 
 **Mohamed Najid** — Master 2 Intelligence Artificielle, Université Claude Bernard Lyon 1
 
